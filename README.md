@@ -39,3 +39,10 @@ All videos are **9:16 vertical, 30 fps, zero-pause editing, loud original copyri
 
 ### 10. Dimagi Paheli #5 — Doctor Ki 3 Goliyan (15.7s, 2D Vector)
 - **Full HD 1080×1920 (1.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_5_doctor_3_goliyan.mp4
+
+### Clean Voice (NO BGM / NO BEATS) — Bunty-Style Tuned Hindi Voice
+- **Paheli #1 (3.4 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_1_nakli_note_riddle_bunty_nobgm.mp4
+- **Paheli #2 (2.2 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_2_hotel_missing_10_bunty_nobgm.mp4
+- **Paheli #3 (2.4 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_3_aam_ghata_car_bunty_nobgm.mp4
+- **Paheli #4 (1.6 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_4_3_darwaze_sher_bunty_nobgm.mp4
+- **Paheli #5 (1.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_5_doctor_3_goliyan_bunty_nobgm.mp4
