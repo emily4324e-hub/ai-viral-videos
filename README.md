@@ -30,3 +30,12 @@ All videos are **9:16 vertical, 30 fps, zero-pause editing, loud original copyri
 
 ### 7. Dimagi Paheli #2 — ₹300 Hotel Bill Missing ₹10 (22.1s, 2D Vector Animation)
 - **Full HD 1080×1920 (2.2 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_2_hotel_missing_10.mp4
+
+### 8. Dimagi Paheli #3 — ₹100 Ka Aam ₹80 Mein, Phir Bhi Red Car?! (18.8s, 2D Vector)
+- **Full HD 1080×1920 (2.4 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_3_aam_ghata_car.mp4
+
+### 9. Dimagi Paheli #4 — 3 Darwaze (Aag / Daku / 2 Saal Bhookhe Sher) (18.4s, 2D Vector)
+- **Full HD 1080×1920 (1.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_4_3_darwaze_sher.mp4
+
+### 10. Dimagi Paheli #5 — Doctor Ki 3 Goliyan (15.7s, 2D Vector)
+- **Full HD 1080×1920 (1.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_5_doctor_3_goliyan.mp4
