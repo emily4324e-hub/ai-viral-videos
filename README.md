@@ -24,3 +24,9 @@ All videos are **9:16 vertical, 30 fps, zero-pause editing, loud original copyri
 ### 5. Sapwa Part 3 — 10 Crore Lottery Scam (20.7s, 132 BPM Fast Been BGM)
 - **Full HD 1080×1920 (9.8 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/sapwa_part3_lottery_scam.mp4
 - **Fast HD 720×1280 (3.6 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/sapwa_part3_lottery_scam_hd.mp4
+
+### 6. Dimagi Paheli #1 — ₹1,000 Nakli Note Riddle (29.4s, 2D Vector Animation)
+- **Full HD 1080×1920 (3.4 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_1_nakli_note_riddle.mp4
+
+### 7. Dimagi Paheli #2 — ₹300 Hotel Bill Missing ₹10 (22.1s, 2D Vector Animation)
+- **Full HD 1080×1920 (2.2 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_2_hotel_missing_10.mp4
