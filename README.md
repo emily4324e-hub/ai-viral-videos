@@ -49,3 +49,7 @@ All videos are **9:16 vertical, 30 fps, zero-pause editing, loud original copyri
 
 ### Singles Match Day 1 — Flat 2D Bean Characters in Party Hats (32.2s, 1080×1920)
 - **Full HD 1080×1920 (13.2 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/singles_match_day1_reel.mp4
+
+### 2026 India Travel Wrapped — 20 Flights Animated Map (45.2s, 1080×1920)
+- **Full HD 1080×1920 (29.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/my_2026_india_travel_map.mp4
+- **Fast HD 720×1280 (6.5 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/my_2026_india_travel_map_hd.mp4
