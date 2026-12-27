@@ -46,3 +46,6 @@ All videos are **9:16 vertical, 30 fps, zero-pause editing, loud original copyri
 - **Paheli #3 (2.4 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_3_aam_ghata_car_bunty_nobgm.mp4
 - **Paheli #4 (1.6 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_4_3_darwaze_sher_bunty_nobgm.mp4
 - **Paheli #5 (1.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/paheli_5_doctor_3_goliyan_bunty_nobgm.mp4
+
+### Singles Match Day 1 — Flat 2D Bean Characters in Party Hats (32.2s, 1080×1920)
+- **Full HD 1080×1920 (13.2 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/singles_match_day1_reel.mp4
