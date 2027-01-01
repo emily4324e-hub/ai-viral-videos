@@ -54,6 +54,6 @@ All videos are **9:16 vertical, 30 fps, zero-pause editing, loud original copyri
 - **Full HD 1080×1920 (29.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/my_2026_india_travel_map.mp4
 - **Fast HD 720×1280 (6.5 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/my_2026_india_travel_map_hd.mp4
 
-### Raat 3:03 AM — Purani Haveli Ka Aaina (Horror Short, 56.0s, 1080×1920, Hinglish Captions)
-- **Full HD 1080×1920 (26.1 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/raat_303_haveli_horror.mp4
-- **Fast HD 720×1280 (7.5 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/raat_303_haveli_horror_hd.mp4
+### Raat 3:03 AM — Purani Haveli Ka Aaina (Horror Short, 48.3s, 1080×1920, Bunty Voice + Hinglish Captions)
+- **Full HD 1080×1920 (22.8 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/raat_303_haveli_horror.mp4
+- **Fast HD 720×1280 (6.6 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/raat_303_haveli_horror_hd.mp4
