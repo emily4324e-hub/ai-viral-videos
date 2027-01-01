@@ -53,3 +53,8 @@ All videos are **9:16 vertical, 30 fps, zero-pause editing, loud original copyri
 ### 2026 India Travel Wrapped — 20 Flights Animated Map (45.2s, 1080×1920)
 - **Full HD 1080×1920 (29.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/my_2026_india_travel_map.mp4
 - **Fast HD 720×1280 (6.5 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/my_2026_india_travel_map_hd.mp4
+
+### Supercar Crash Showdown — "Will It Survive?" 3D Physics Test (56.8s, 30 fps)
+- **Full HD 1080×1920:** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/supercar_crash_showdown_3d_1080p.mp4
+- **Fast HD 720×1280:** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/supercar_crash_showdown_3d_720p_hd.mp4
+
