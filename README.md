@@ -58,3 +58,9 @@ All videos are **9:16 vertical, 30 fps, zero-pause editing, loud original copyri
 - **Full HD 1080×1920:** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/supercar_crash_showdown_3d_1080p.mp4
 - **Fast HD 720×1280:** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/supercar_crash_showdown_3d_720p_hd.mp4
 
+### Real 3D Supercar Crash Test — PBR Wet Road & Sunset HDRI (54.7s, 30 fps)
+Real detailed `.glb` vehicles (**Ferrari 458 Italia**, **Lamborghini Aventador**, **BMW M3 E30**, **Tesla Model 3**), Poly Haven CC0 PBR asphalt/concrete/sandstone & HDRI lighting, live planar wet-road reflections, wind flags/dust, and clean minimal title cards.
+- **Full HD 1080×1920 (40.7 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/real_3d_supercar_crash_test_1080p.mp4
+- **Fast HD 720×1280 (25 MB):** https://raw.githubusercontent.com/emily4324e-hub/ai-viral-videos/main/real_3d_supercar_crash_test_720p_hd.mp4
+
+
